@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">Rodriguez_Barranco_Daniel_PMDM_Tarea02</string>
+    <string name="atras">Atrás</string>
+    <string name="limpiar">Limpiar</string>
+    <string name="siguiente">Siguiente</string>
+    <string name="hacer_pedido">Hacer pedido</string>
+    <string name="ayuda">Ayuda</string>
+    <string name="acerca_de">Acerca de...</string>
+    <string name="finalizar">Finalizar</string>
+    <string name="nombre_empresa">La HamBurguesía</string>
+    <string name="registro">Registro</string>
+    <string name="vegano">Vegano</string>
+    <string name="volver">Volver</string>
+    <string name="cantidad">Cant.</string>
+    <string name="bebidas">Bebidas</string>
+    <string name="cerveza">Cerveza</string>
+    <string name="anadir">Añadir</string>
+    <string name="cola">Coca \nCola</string>
+    <string name="nestea">Nestea</string>
+    <string name="fanta">Fanta \nNaranja</string>
+    <string name="hamburguesas">Hamburguesas</string>
+    <string name="resumen">Resumen del pedido</string>
+    <string name="imagen">Imagen</string>
+    <string name="nombre">Nombre</string>
+    <string name="precio">Precio</string>
+    <string name="simple">Simple</string>
+    <string name="completa">Completa</string>
+    <string name="especial">Especial</string>
+    <string name="telefono">Teléfono</string>
+    <string name="direccion">Dirección</string>
+
+    <string name="autoria">La HamBurguesía \n\n Autor: Daniel Rodríguez Barranco \n\nAño 2022</string>
+    <string name="textoAyuda" translatable="false">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus vel vestibulum lorem,
+        a venenatis neque. Aenean eros lorem, malesuada at velit sed, euismod accumsan urna. Pellentesque in metus vitae
+        neque vestibulum tempus at interdum odio. Vivamus tristique nec nisi sed consequat. Class aptent taciti sociosqu ad litora
+        torquent per conubia nostra, per inceptos himenaeos. Morbi non quam tincidunt turpis sagittis rhoncus. Suspendisse mollis metus
+        vitae est tempor accumsan. Proin non bibendum odio. Maecenas accumsan leo lacus, at varius mauris faucibus vel. Aenean tempus,
+        risus non finibus pretium, dui tortor vulputate mauris, non pharetra eros libero in sem.
+
+        Curabitur tempus placerat vestibulum. Ut lobortis pulvinar purus at aliquet. Duis ultricies augue tortor,
+        sed eleifend magna sodales ut. Sed tincidunt erat vel massa elementum, a ultrices tellus laoreet.
+        Nunc id lobortis lectus, id pulvinar ex. Duis ultrices, libero at fringilla vehicula, ante velit feugiat risus,
+        in cursus dui enim eu magna. Ut sed felis velit. Duis mattis blandit porttitor. Aliquam sit amet euismod mauris.
+        Proin tincidunt hendrerit ipsum, ut feugiat mi vulputate ac. Pellentesque commodo diam ex, vitae cursus orci vulputate ac.
+        Sed maximus posuere nisi, eget auctor purus cursus quis.
+
+        Donec eget semper nisl. Pellentesque tincidunt felis ligula, eu faucibus nisl malesuada sodales.
+        Aliquam faucibus, eros ut gravida convallis, neque ante volutpat leo, ut tempor massa dui vel mi. Nulla at commodo felis.
+        Aenean a convallis lorem, at laoreet nisl. Maecenas suscipit libero sed dolor rhoncus sodales. Vivamus vehicula mollis massa,
+        at mattis sem ultricies et. Donec vehicula eleifend tristique. Integer pulvinar vel mauris in tempus. Aenean dignissim orci rutrum fermentum dapibus.
+        Suspendisse potenti. Proin efficitur nisi id felis sollicitudin, eu auctor libero placerat. Maecenas maximus consequat dignissim.
+
+        Integer interdum orci urna, non congue mi posuere at. Integer lectus diam, consequat ac augue at, posuere mattis eros.
+        Donec vestibulum mauris at odio rhoncus euismod. Vestibulum sit amet ultrices velit, in pretium massa. Mauris augue quam,
+        vestibulum sed nisi nec, mattis maximus arcu. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc posuere non enim eu pharetra.
+        In maximus, massa sed aliquam interdum, metus libero placerat ante, ac finibus ligula felis sit amet ex. Sed vel dui id dui vestibulum aliquet at quis risus.
+        Etiam in nunc in metus tincidunt finibus non sed elit. Donec aliquet orci quam, vitae sodales est consectetur ac.
+
+        Nulla et dolor tincidunt, efficitur felis in, vehicula eros. Donec convallis dui sed ultricies imperdiet. Integer hendrerit id ante id euismod. Mauris nibh justo,
+        fringilla at magna at, egestas semper ipsum. Duis a lacus luctus, varius ligula quis, gravida lorem. Ut sed congue lorem. Mauris sollicitudin tristique libero,
+        finibus scelerisque erat euismod non. Cras eleifend gravida mauris, ut ornare lorem rutrum et. Mauris aliquam nisl odio, et tristique nunc tincidunt non.
+        Suspendisse rhoncus ac nibh et iaculis. Ut nec ipsum felis. Nam id rhoncus sapien. Suspendisse potenti. Pellentesque eget mauris tristique, porta lorem quis,
+        venenatis risus.</string>
+</resources>

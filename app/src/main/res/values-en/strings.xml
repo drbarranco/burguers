@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <string name="app_name">Rodriguez_Barranco_Daniel_PMDM_Task02</string>
+        <string name="atras">Back</string>
+        <string name="limpiar">Clear</string>
+        <string name="siguiente">Next</string>
+        <string name="hacer_pedido">Order</string>
+        <string name="ayuda">Help</string>
+        <string name="acerca_de">About...</string>
+        <string name="finalizar">Finalize</string>
+        <string name="nombre_empresa">The Bourgeroisie</string>
+        <string name="registro">Registration</string>
+        <string name="vegano">Vegan</string>
+        <string name="volver">Back</string>
+        <string name="cantidad">Sum</string>
+        <string name="bebidas">Drinks</string>
+        <string name="cerveza">Beer</string>
+        <string name="anadir">Add</string>
+        <string name="cola">Coke</string>
+        <string name="nestea">Nestea</string>
+        <string name="fanta">Fanta \nOrange</string>
+        <string name="hamburguesas">Burguers</string>
+        <string name="resumen">Order Summary</string>
+        <string name="imagen">Image</string>
+        <string name="nombre">Name</string>
+        <string name="precio">Price</string>
+        <string name="simple">Simple</string>
+        <string name="completa">Complet</string>
+        <string name="especial">Special</string>
+        <string name="telefono">Phone number</string>
+        <string name="direccion">Address</string>
+
+        <string name="autoria">The Bourgeroisie \n\n Author: Daniel Rodríguez Barranco \n\nyear 2022</string>
+</resources>
